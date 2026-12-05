@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t d">
+  <title id="t">Illustration of a developer at a laptop</title>
+  <desc id="d">A cartoon developer wearing headphones and glasses sits behind a laptop with a glowing C++ logo, next to a steaming coffee cup, surrounded by floating code symbols.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2a44"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .float { animation: float 5s ease-in-out infinite; }
+      .float.b { animation-delay: -1.5s; animation-duration: 6s; }
+      .float.c { animation-delay: -3s; animation-duration: 7s; }
+      .glow { animation: glow 2.4s ease-in-out infinite; }
+      .steam { animation: steam 2.8s ease-in-out infinite; }
+      .steam.b { animation-delay: -1.4s; }
+      .blink { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+      .twinkle { animation: twinkle 3s ease-in-out infinite; }
+      .twinkle.b { animation-delay: -1s; }
+      .twinkle.c { animation-delay: -2s; }
+      .type { animation: type 1.2s steps(2) infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+      @keyframes glow { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      @keyframes steam { 0% { opacity: 0; transform: translateY(5px); } 50% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+      @keyframes type { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <circle cx="200" cy="200" r="190" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <circle cx="200" cy="230" r="150" fill="url(#glow)"/>
+
+  <circle class="twinkle" cx="80" cy="70" r="2.5" fill="#e6edf3"/>
+  <circle class="twinkle b" cx="320" cy="60" r="2" fill="#e6edf3"/>
+  <circle class="twinkle c" cx="350" cy="170" r="2.5" fill="#e6edf3"/>
+  <circle class="twinkle b" cx="45" cy="190" r="2" fill="#e6edf3"/>
+  <circle class="twinkle" cx="270" cy="38" r="1.8" fill="#e6edf3"/>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-weight="700">
+    <text class="float" x="62" y="125" font-size="26" fill="#58a6ff">{ }</text>
+    <text class="float b" x="296" y="112" font-size="24" fill="#3fb950">&lt;/&gt;</text>
+    <text class="float c" x="34" y="214" font-size="18" fill="#d2a8ff">#include</text>
+    <text class="float" x="300" y="228" font-size="22" fill="#f0883e">0x1F</text>
+  </g>
+
+  <!-- torso (hoodie) -->
+  <path d="M130 310 L135 238 Q140 200 175 196 L225 196 Q260 200 265 238 L270 310 Z" fill="#2f81f7"/>
+  <path d="M176 196 Q200 222 224 196" fill="none" stroke="#1f5fbf" stroke-width="6" stroke-linecap="round"/>
+  <line x1="190" y1="212" x2="188" y2="236" stroke="#e6edf3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="210" y1="212" x2="212" y2="236" stroke="#e6edf3" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- neck and head -->
+  <rect x="192" y="184" width="16" height="16" rx="4" fill="#e0ac69"/>
+  <circle cx="200" cy="150" r="38" fill="#f1c27d"/>
+  <path d="M161 148 C158 104 242 104 239 148 C226 126 174 126 161 148 Z" fill="#2b2118"/>
+
+  <!-- headphones -->
+  <path d="M158 150 C158 98 242 98 242 150" fill="none" stroke="#8b949e" stroke-width="6" stroke-linecap="round"/>
+  <rect x="150" y="140" width="14" height="28" rx="6" fill="#30363d" stroke="#8b949e" stroke-width="2"/>
+  <rect x="236" y="140" width="14" height="28" rx="6" fill="#30363d" stroke="#8b949e" stroke-width="2"/>
+
+  <!-- face -->
+  <circle cx="186" cy="153" r="10" fill="none" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="214" cy="153" r="10" fill="none" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="196" y1="153" x2="204" y2="153" stroke="#e6edf3" stroke-width="2"/>
+  <circle class="blink" cx="186" cy="153" r="2.6" fill="#1b1b1b"/>
+  <circle class="blink" cx="214" cy="153" r="2.6" fill="#1b1b1b"/>
+  <path d="M190 172 Q200 180 210 172" fill="none" stroke="#7a4a2a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- arms -->
+  <path d="M138 234 Q108 266 130 298" fill="none" stroke="#2f81f7" stroke-width="20" stroke-linecap="round"/>
+  <path d="M262 234 Q292 266 270 298" fill="none" stroke="#2f81f7" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- laptop (back of the lid faces the viewer) -->
+  <rect x="122" y="250" width="156" height="60" rx="7" fill="#21262d" stroke="#30363d" stroke-width="2"/>
+  <text class="glow" x="200" y="288" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" fill="#58a6ff">C++</text>
+  <rect x="104" y="310" width="192" height="7" rx="3.5" fill="#30363d"/>
+  <rect x="70" y="317" width="260" height="9" rx="4.5" fill="#161b22" stroke="#30363d"/>
+
+  <!-- hands on the keyboard edge -->
+  <circle cx="130" cy="300" r="9" fill="#f1c27d"/>
+  <circle cx="270" cy="300" r="9" fill="#f1c27d"/>
+
+  <!-- coffee -->
+  <rect x="302" y="288" width="30" height="30" rx="5" fill="#e6edf3"/>
+  <path d="M332 294 q14 0 14 12 t-14 12" fill="none" stroke="#e6edf3" stroke-width="4"/>
+  <rect x="302" y="288" width="30" height="7" rx="3" fill="#6e4a2e"/>
+  <path class="steam" d="M312 280 q-5 -8 0 -16" fill="none" stroke="#8b949e" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="steam b" d="M323 280 q-5 -8 0 -16" fill="none" stroke="#8b949e" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- terminal cursor -->
+  <rect class="type" x="88" y="340" width="12" height="3" fill="#3fb950"/>
+</svg>
